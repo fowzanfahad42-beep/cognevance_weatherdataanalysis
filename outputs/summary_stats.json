@@ -1,0 +1,209 @@
+{
+  "total_records": 1461,
+  "date_range": {
+    "start": "2022-01-01",
+    "end": "2025-12-31"
+  },
+  "overall": {
+    "mean_temp_c": 12.77,
+    "std_temp_c": 9.42,
+    "mean_humidity_pct": 68.7,
+    "total_rainfall_mm": 5080.0,
+    "rainy_days_total": 614,
+    "rainy_days_pct": 42.03
+  },
+  "extremes": {
+    "hottest_day": {
+      "date": "2025-06-24",
+      "temp_max_c": 40.4
+    },
+    "coldest_day": {
+      "date": "2022-01-31",
+      "temp_min_c": -17.3
+    },
+    "wettest_day": {
+      "date": "2022-10-04",
+      "rainfall_mm": 183.6
+    }
+  },
+  "monthly_highlights": {
+    "warmest_month": {
+      "month": "Jul",
+      "avg_temp_mean_c": 25.74
+    },
+    "coldest_month": {
+      "month": "Jan",
+      "avg_temp_mean_c": 0.47
+    },
+    "wettest_month": {
+      "month": "Mar",
+      "avg_monthly_rainfall_mm": 144.32
+    },
+    "driest_month": {
+      "month": "Feb",
+      "avg_monthly_rainfall_mm": 48.68
+    },
+    "most_humid_month": {
+      "month": "Dec",
+      "avg_humidity_pct": 72.44
+    },
+    "least_humid_month": {
+      "month": "Apr",
+      "avg_humidity_pct": 65.12
+    }
+  },
+  "annual": [
+    {
+      "year": 2022,
+      "avg_temp_mean_c": 12.49,
+      "max_temp_c": 38.0,
+      "min_temp_c": -17.3,
+      "total_rainfall_mm": 1317.7,
+      "avg_humidity_pct": 68.82,
+      "rainy_days": 150
+    },
+    {
+      "year": 2023,
+      "avg_temp_mean_c": 13.0,
+      "max_temp_c": 35.9,
+      "min_temp_c": -16.6,
+      "total_rainfall_mm": 1487.3,
+      "avg_humidity_pct": 71.02,
+      "rainy_days": 170
+    },
+    {
+      "year": 2024,
+      "avg_temp_mean_c": 13.05,
+      "max_temp_c": 36.3,
+      "min_temp_c": -14.9,
+      "total_rainfall_mm": 1232.5,
+      "avg_humidity_pct": 68.86,
+      "rainy_days": 150
+    },
+    {
+      "year": 2025,
+      "avg_temp_mean_c": 12.53,
+      "max_temp_c": 40.4,
+      "min_temp_c": -16.8,
+      "total_rainfall_mm": 1042.5,
+      "avg_humidity_pct": 66.08,
+      "rainy_days": 144
+    }
+  ],
+  "seasonal": [
+    {
+      "season": "Winter",
+      "avg_temp_mean_c": 1.49,
+      "avg_temp_range_c": 8.36,
+      "avg_daily_rainfall_mm": 2.84,
+      "avg_humidity_pct": 69.27,
+      "rainy_day_pct": 32.69
+    },
+    {
+      "season": "Spring",
+      "avg_temp_mean_c": 11.45,
+      "avg_temp_range_c": 10.07,
+      "avg_daily_rainfall_mm": 4.09,
+      "avg_humidity_pct": 67.24,
+      "rainy_day_pct": 47.55
+    },
+    {
+      "season": "Summer",
+      "avg_temp_mean_c": 23.83,
+      "avg_temp_range_c": 10.03,
+      "avg_daily_rainfall_mm": 3.42,
+      "avg_humidity_pct": 68.39,
+      "rainy_day_pct": 51.9
+    },
+    {
+      "season": "Autumn",
+      "avg_temp_mean_c": 14.11,
+      "avg_temp_range_c": 9.35,
+      "avg_daily_rainfall_mm": 3.55,
+      "avg_humidity_pct": 69.91,
+      "rainy_day_pct": 35.71
+    }
+  ],
+  "correlations": {
+    "temp_mean_c": {
+      "temp_mean_c": 1.0,
+      "temp_max_c": 0.987,
+      "temp_min_c": 0.984,
+      "temp_range_c": 0.28,
+      "rainfall_mm": 0.058,
+      "humidity_pct": 0.12,
+      "wind_speed_max_kmh": -0.109,
+      "pressure_hpa": -0.225
+    },
+    "temp_max_c": {
+      "temp_mean_c": 0.987,
+      "temp_max_c": 1.0,
+      "temp_min_c": 0.951,
+      "temp_range_c": 0.417,
+      "rainfall_mm": 0.017,
+      "humidity_pct": 0.073,
+      "wind_speed_max_kmh": -0.116,
+      "pressure_hpa": -0.197
+    },
+    "temp_min_c": {
+      "temp_mean_c": 0.984,
+      "temp_max_c": 0.951,
+      "temp_min_c": 1.0,
+      "temp_range_c": 0.116,
+      "rainfall_mm": 0.093,
+      "humidity_pct": 0.172,
+      "wind_speed_max_kmh": -0.123,
+      "pressure_hpa": -0.232
+    },
+    "temp_range_c": {
+      "temp_mean_c": 0.28,
+      "temp_max_c": 0.417,
+      "temp_min_c": 0.116,
+      "temp_range_c": 1.0,
+      "rainfall_mm": -0.218,
+      "humidity_pct": -0.27,
+      "wind_speed_max_kmh": -0.009,
+      "pressure_hpa": 0.049
+    },
+    "rainfall_mm": {
+      "temp_mean_c": 0.058,
+      "temp_max_c": 0.017,
+      "temp_min_c": 0.093,
+      "temp_range_c": -0.218,
+      "rainfall_mm": 1.0,
+      "humidity_pct": 0.438,
+      "wind_speed_max_kmh": 0.25,
+      "pressure_hpa": -0.246
+    },
+    "humidity_pct": {
+      "temp_mean_c": 0.12,
+      "temp_max_c": 0.073,
+      "temp_min_c": 0.172,
+      "temp_range_c": -0.27,
+      "rainfall_mm": 0.438,
+      "humidity_pct": 1.0,
+      "wind_speed_max_kmh": -0.098,
+      "pressure_hpa": -0.158
+    },
+    "wind_speed_max_kmh": {
+      "temp_mean_c": -0.109,
+      "temp_max_c": -0.116,
+      "temp_min_c": -0.123,
+      "temp_range_c": -0.009,
+      "rainfall_mm": 0.25,
+      "humidity_pct": -0.098,
+      "wind_speed_max_kmh": 1.0,
+      "pressure_hpa": -0.366
+    },
+    "pressure_hpa": {
+      "temp_mean_c": -0.225,
+      "temp_max_c": -0.197,
+      "temp_min_c": -0.232,
+      "temp_range_c": 0.049,
+      "rainfall_mm": -0.246,
+      "humidity_pct": -0.158,
+      "wind_speed_max_kmh": -0.366,
+      "pressure_hpa": 1.0
+    }
+  }
+}
